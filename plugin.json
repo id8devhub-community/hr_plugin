@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "email": "0xshubham.shakti@gmail.com",
+    "name": "Shubham Shakti"
+  },
+  "description": "A practical HR operations copilot for technology companies, covering hiring, employee lifecycle, attendance, payroll preparation, performance, learning, helpdesk and workforce analytics.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "Interactive"
+        ],
+        "category": "Business & Operations",
+        "defaultPrompt": [
+          "Help me run today's HR operations and identify pending actions.",
+          "Create a hiring and onboarding plan for a technology role.",
+          "Help me analyse an anonymised employee and HR metrics dataset."
+        ],
+        "developerName": "Shubham Shakti",
+        "displayName": "HR Copilot AI",
+        "longDescription": "An HR manager's copilot for technology teams of approximately 51\u2013200 employees. Provides structured workflows, checklists, templates, decision support and analytics guidance for recruitment, employee records, onboarding and offboarding, leave and attendance, payroll preparation, performance management, employee helpdesk, and training and development. This initial release provides workflow guidance only; it does not connect to an HRMS, email, calendar, chat, spreadsheet or document system and does not approve or change employee records.",
+        "shortDescription": "HR workflows and insights"
+      }
+    }
+  },
+  "name": "hr-copilot-ai",
+  "version": "0.1.0"
+}
